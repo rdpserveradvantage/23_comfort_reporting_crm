@@ -1,0 +1,37 @@
+# Node modules
+node_modules/
+
+# Composer vendor folder
+vendor/
+
+# Log files
+*.log
+
+# Environment files
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+tmp/
+temp/
+
+# Cache
+cache/
+*.cache
+
+# Excel / CSV exports
+*.csv
+*.xlsx
+
+# PHP error logs
+error_log
+
+# WAMP/XAMPP logs
+logs/
